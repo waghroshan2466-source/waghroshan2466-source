@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi there! 👋 Roshan Wagh
 
-<!--
-**waghroshan2466-source/waghroshan2466-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Engineering Student
 
-Here are some ideas to get you started:
+🌱 Currently Learning C++, Python, SQL ,cloud computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👩‍💻 About Me
+
+- 🎓 I'm pursuing Information Technology Engineering.
+- 🌱 I'm learning programming and new technologies.
+- 💡 I love learning new things and building projects.
+
+🛠️ Technical Skills
+
+- C++
+- Python
+- SQL
+- HTML
+- CSS
+  
+
+📂 My Projects
+
+- CampusIQ – AI-Powered Smart Campus Management System
+
+🎯 My Goals
+
+- Improve my programming skills.
+- Build real-world projects.
+- Gain industry experience.
+  
+
+🤝 Connect With Me
+
+- https://www.linkedin.com/in/roshan-wagh-046392389
+
+---
+
+✨ Learning | Building | Growing ✨
